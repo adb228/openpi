@@ -1,9 +1,10 @@
 {
   "name": "OpenPI GPU Development",
-  "image": "nvidia/cuda:12.1-devel-ubuntu22.04",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11-bullseye",
   "features": {
-    "ghcr.io/devcontainers/features/python:1": {
-      "version": "3.11"
+    "ghcr.io/devcontainers/features/nvidia-cuda:1": {
+      "version": "12.1",
+      "cudnn": "8"
     },
     "ghcr.io/devcontainers/features/git:1": {},
     "ghcr.io/devcontainers/features/github-cli:1": {}
@@ -19,14 +20,14 @@
     "vscode": {
       "extensions": [
         "ms-python.python",
-        "ms-python.pylance",
+        "ms-python.pylance", 
         "ms-toolsai.jupyter",
         "GitHub.copilot"
       ],
       "settings": {
-        "python.defaultInterpreterPath": "/usr/bin/python3"
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
       }
     }
   },
-  "remoteUser": "root"
+  "remoteUser": "vscode"
 }
